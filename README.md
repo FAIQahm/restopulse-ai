@@ -2,7 +2,7 @@
 
 For whatsapp:
 
-![Combined WhatsApp Workflow](./combined-for-whatsapp)
+![Combined WhatsApp Workflow](./assets/combined-for-whatsapp)
 
 
 Demo Video Link: 🔗 Video Link
@@ -10,7 +10,7 @@ Demo Video Link: 🔗 Video Link
 
 For website:
 
-![Combined Website Workflow](./combined-website-workflow.png)
+![Combined Website Workflow](./assets/combined-website-workflow.png)
 
 ## Technology Document
 
